@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AllerScope website</title>
+<meta name="claude:search" content="Website for AllerScope, a student-designed box that counts pollen on your block with a microscope camera and AI. Ten pages with a menu: home with the 43-second pitch video, solution, development, market, team, partners, impact, contact, get a box, and privacy. Greens and amber with drawn microscope scenes. Also called a team site, product site or Conrad Challenge website.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fbfcf7;--ink:#25302a;--soft:#e8efdf;--mid:#c9d6bf;--green:#1d7431;--deep:#1f4528;--amber:#fdbc5b;--quiet:#4d5c50}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.12;margin:0;text-wrap:balance;font-weight:800}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(26px,3.3vw,37px)}h3{font-size:20px;line-height:1.25;font-weight:700}
+p,ul,ol{margin:0}p{max-width:68ch}ul,ol{padding-left:1.2em}li+li{margin-top:8px}
+img{max-width:100%;height:auto;display:block}
+.pic{border-radius:16px;width:100%}
+a{color:var(--green);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+.w{max-width:1240px;margin:0 auto;display:grid;gap:28px}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.soft{background:var(--soft)}
+.dark{background:var(--deep);color:#fff}.dark a:not(.btn){color:#d9ecd0}
+.two{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));align-items:center}
+.top{align-items:start}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.cards>*{background:var(--soft);border-radius:16px;padding:22px;display:grid;gap:8px;align-content:start}
+.soft .cards>*{background:var(--bg)}
+.st{display:grid;gap:18px;align-content:start}
+.big{font:800 clamp(38px,5vw,56px)/1 Montserrat,Inter,sans-serif;color:var(--green)}
+.lead{font-size:clamp(19px,2vw,22px);line-height:1.45}
+.note{font-size:14px;color:var(--quiet)}.dark .note{color:#d9ecd0}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--mid)}
+nav{max-width:1240px;margin:0 auto;padding:6px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:0 2px}
+nav .brand{margin-right:auto;display:flex;align-items:center;gap:10px;min-height:52px;text-decoration:none;font:800 21px Montserrat,Inter,sans-serif;color:#2f2d2c}
+nav .brand img{height:42px;width:auto}nav .brand b{color:#1d7431;font-weight:800}
+nav a:not(.brand){color:var(--ink);text-decoration:none;padding:10px;min-height:44px;font-size:15px;border-radius:8px}
+nav a:not(.brand):hover{background:var(--soft)}
+nav a[aria-current]{font-weight:600;box-shadow:inset 0 -3px var(--green);border-radius:0}
+.hero{background:linear-gradient(#f3f6ec,#d7e6cc);padding:clamp(28px,4vw,56px) max(5vw,16px) 0}
+.hero .w{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:center;gap:clamp(20px,4vw,56px)}
+.hero .st{padding-bottom:clamp(20px,4vw,56px)}
+.hero .logo{width:min(250px,56vw)}
+.hero .scope{width:100%;max-width:640px;justify-self:center;align-self:end;margin-bottom:-2px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;background:var(--green);color:#fff}
+.btn.b{background:#fff;color:#1f4528;box-shadow:inset 0 0 0 2px #1d7431}
+.dark .btn{background:var(--amber);color:#25302a}.dark .btn.b{background:#fff;box-shadow:none}
+#film{height:clamp(300px,58vw,760px);width:100%}
+#film a{display:grid;gap:14px;color:#fff;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--mid);vertical-align:top}
+thead th{border-bottom:2px solid var(--ink)}tbody th{font-weight:600}
+.us{background:#fff3dc}
+.bars{display:grid;gap:18px}.bars i{display:block;height:22px;border-radius:6px;background:#8fae8a;margin-top:6px;min-width:6px}.bars .r i{background:var(--amber);box-shadow:inset 0 0 0 2px #25302a}
+.steps{list-style:none;padding:0}
+.steps li{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:6px 28px;padding:20px 0;border-top:1px solid var(--mid);margin:0}
+.steps b{font:700 19px/1.25 Montserrat,Inter,sans-serif}
+.face{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:800 26px Montserrat,Inter,sans-serif}
+.warn{background:#fff3dc;border-radius:16px;padding:20px 22px;font-weight:600}
+footer{background:#17331e;color:#fff;padding:44px max(5vw,16px)}
+footer .w{gap:16px}footer p{font-size:15px}footer a{color:#d9ecd0}
+footer .plate{background:#f3f6ec;border-radius:16px;padding:14px;width:140px}
+[hidden]{display:none!important}
+@media(max-width:1080px){header{position:static}html{scroll-padding-top:0}}
+@media(max-width:600px){.steps li{grid-template-columns:minmax(0,1fr)}nav a:not(.brand){padding:10px 8px}nav .brand{width:100%}
+.stack{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--mid)}.stack th,.stack td{border:0;padding:3px 0}.stack tbody th{font-size:18px}.stack td{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:8px}.stack td::before{content:attr(data-l);color:var(--quiet)}.stack .us{background:none;font-weight:600}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Pages">
+<a class="brand" href="#home" aria-label="AllerScope home"><img src="mark.png" width="185" height="240" alt=""><span>Aller<b>Scope</b></span></a>
+<a href="#home">Home</a><a href="#solution">Solution</a><a href="#development">Development</a><a href="#market">Market</a><a href="#team">Team</a><a href="#partners">Partners</a><a href="#impact">Impact</a><a href="#contact">Contact</a><a href="#get-a-box">Get a box</a>
+</nav></header>
+<main>
+
+<div class="page" id="home">
+<section class="hero"><div class="w">
+<div class="st"><img class="logo" src="logo.png" width="685" height="700" alt="AllerScope logo: a microscope, a green leaf and amber pollen">
+<h1>Know what is in your air.</h1>
+<p class="lead">AllerScope is a small box that photographs pollen on your block every hour, so you can see what is really in the air.</p>
+<div class="btns"><a class="btn" href="#video" data-jump>Watch the video</a><a class="btn b" href="#solution">See how it works</a></div></div>
+<img class="scope" src="microscope.svg" width="1190" height="970" alt="The AllerScope box cut open: a microscope with a camera on top looks down at a strip of pollen tape">
+</div></section>
+
+<section class="band dark" id="video"><div class="w">
+<h2>AllerScope in 43 seconds</h2>
+<div id="film" title="AllerScope video"><a href="https://claude.ai/artifact/V4qpCReiY8Mydz6MnbcpiQ"><img class="pic" src="history.jpg" width="1500" height="689" alt="A sample patient's pollen and symptom history">Open the AllerScope video</a></div>
+<p class="note">The patient in the video is made up. The history feature is a concept we are still building, and it is not a diagnosis.</p>
+</div></section>
+
+<section class="band"><div class="w two">
+<img src="lens.svg" width="960" height="975" alt="Pollen grains from juniper, oak, pine and grass seen through a round microscope view" style="width:100%;max-width:460px;justify-self:center">
+<div class="st"><h2>The forecast says low. Your eyes are itching.</h2>
+<p>Many pollen forecasts are computer estimates for a whole area. Real counts come from a small number of stations that catch pollen and count it. One national study could draw on only 50 of them across the mainland United States.</p>
+<p>So a family has to guess: is it the oak outside the window, the grass at practice, or the juniper that fills the Texas air every winter?</p>
+<p>We wanted to stop guessing and look.</p>
+<p class="note">Why this matters to each of us: every teammate should add one or two sentences here in their own words.</p></div>
+</div></section>
+
+<section class="band soft"><div class="w"><h2>Who this affects</h2>
+<div class="cards">
+<div><span class="big">1 in 4</span><p>US adults has a diagnosed seasonal allergy.</p></div>
+<div><span class="big">27 million</span><p>people in the United States have asthma, and pollen can be a trigger.</p></div>
+<div><span class="big">20 days</span><p>is how much earlier pollen seasons began in North America in 2018 than in 1990. They also carried about 21% more pollen.</p></div>
+</div><p class="note">Sources: CDC National Center for Health Statistics, 2024 data. CDC National Health Interview Survey, 2024. Anderegg and others, PNAS, 2021. Station count: Lo and others, Aerobiologia, 2019.</p></div></section>
+
+<section class="band"><div class="w two top">
+<div class="st"><h2>Our mission</h2><p class="lead">Give every allergy and asthma family a real measurement of the pollen on their own street.</p></div>
+<div class="st"><h2>Our vision</h2><p class="lead">A box on every block, and a shared map that shows what is in the air right now.</p></div>
+</div></section>
+
+<section class="band dark"><div class="w">
+<h2>One box, three jobs</h2>
+<div class="two top">
+<div class="st"><h3>Catch it</h3><p>A quiet fan pulls air past sticky tape. The tape moves on every hour, so each hour gets a clean patch.</p></div>
+<div class="st"><h3>Count it</h3><p>A microscope camera photographs the patch, and AI is trained to name and count the grains.</p></div>
+<div class="st"><h3>Connect it</h3><p>A ten-second symptom diary shows which pollen lines up with your worst days.</p></div>
+</div>
+<div class="btns"><a class="btn" href="#solution">Learn more</a><a class="btn b" href="#get-a-box">Request a demo</a><a class="btn b" href="#contact">Contact the team</a></div>
+</div></section>
+</div>
+
+<div class="page" id="solution" hidden>
+<section class="band"><div class="w two">
+<div class="st"><h1>How AllerScope works</h1>
+<p class="lead">It uses the same idea as the traps that official stations use: catch pollen on something sticky, then look at it under a microscope. We want a box to do both by itself.</p>
+<p>The result is a count in grains per cubic meter of air, the same unit the stations use, so the two can be compared.</p></div>
+<img src="microscope.svg" width="1190" height="970" alt="The box cut open, showing camera, lens, pollen tape on two reels, and a light underneath">
+</div></section>
+<section class="band soft"><div class="w"><h2>From air to answer</h2>
+<ol class="steps">
+<li><b>Air in</b><p>A small fan draws a measured amount of air through a slit.</p></li>
+<li><b>Pollen sticks</b><p>Grains land on clear sticky tape, and a motor moves it along each hour.</p></li>
+<li><b>Picture taken</b><p>A light shines through the tape while a Raspberry Pi camera looks through a microscope lens.</p></li>
+<li><b>AI counts</b><p>It separates pollen from dust, names the type, and marks anything it isn't sure of as unidentified.</p></li>
+<li><b>You see it</b><p>The count goes to a map and a free app, with a simple level from low to very high.</p></li>
+</ol>
+<img class="pic" src="tape.jpg" width="1500" height="391" alt="Drawing of the pollen tape moving between two reels, one patch an hour, with a bar for each count"><p class="note">This is a drawing from our video. The bars are not real counts.</p></div></section>
+<section class="band"><div class="w"><h2>A history that looks for your pattern</h2>
+<p>You log sneezing, itchy eyes and other symptoms in about ten seconds a day. Over a season, the app compares your worst days with the pollen near you and shows a possible trigger to take to your doctor.</p>
+<img class="pic" src="history.jpg" width="1500" height="689" alt="Concept screen for a sample patient. Juniper lines up with symptoms in two winters, oak in one spring, grass does not. A note says it is a pattern to show a doctor, not a diagnosis.">
+<p class="note">This is a concept screen with made-up data. Spotting an allergy that is only starting is an idea we have not tested.</p></div></section>
+<section class="band soft"><div class="w">
+<div class="st"><h2>Test results</h2><p class="lead">We have no results to publish yet. Real charts will go here.</p>
+<p>We plan to train the AI on at least 500 labeled grains and test it on pictures it has never seen. Then a teammate will count the same tape by hand, without seeing the AI's answer, and we will compare the two.</p></div>
+</div></section>
+<section class="band"><div class="w"><h2>Technical specifications</h2>
+<table class="stack" id="spec"><thead><tr><th>Part</th><th>What we use</th><th>What it does</th></tr></thead><tbody></tbody></table>
+<p>Parts for one basic prototype come to $146.49, delivered with tax. Our goal is a box for about $120.</p>
+<div class="two top"><div class="st"><h3>Prototype gallery</h3><p>The pictures on this site are drawings. Photos of the real box and real pollen will replace them.</p></div>
+<div class="st"><h3>What comes next</h3><ul><li>More pollen types and mold spores</li><li>A smoke sensor in the same box</li><li>More boxes on the shared map</li><li>A finer lens for grains that look alike</li></ul></div></div></div></section>
+</div>
+
+<div class="page" id="development" hidden>
+<section class="band"><div class="w"><h1>Microscope first, then everything else</h1>
+<p class="lead">We build in an order where something always works, so there is a demo at every step.</p>
+<ol class="steps">
+<li><b>Concept</b><p>Could a cheap camera and a microscope lens do what a counting station does?</p></li>
+<li><b>Research</b><p>We compared counting stations, automatic monitors, forecast apps and allergy tests, and planned interviews with allergists and pollen counters.</p></li>
+<li><b>Design</b><p>One prototype, a parts list with real prices, and a job for each of the five of us.</p></li>
+<li><b>Prototype</b><p>First a clear picture of a grain, then a first AI model, then the fan and tape, then all of it in one box.</p></li>
+<li><b>Testing</b><p>The box runs outdoors in Austin during juniper season, which starts in mid-December and ends around early March.</p></li>
+<li><b>Conrad Challenge</b><p>Our Innovation Stage entry is due January 7, 2027.</p></li>
+</ol><p class="note">Dates and photos for each step should come from the team. Juniper season: Texas A&amp;M Forest Service.</p></div></section>
+<section class="band soft"><div class="w"><h2>How the design changed</h2><div class="cards">
+<div><h3>Plan 1</h3><p>A smaller Raspberry Pi board, and two or three boxes. The small board sold out everywhere we looked.</p></div>
+<div><h3>Plan 2</h3><p>One box with a faster Raspberry Pi 4. Simple sticky slides cover the other test sites.</p></div>
+<div><h3>Plan 3</h3><p>Tougher plastic for the outdoor parts, because Texas sun and rain are hard on a printed case.</p></div>
+</div><p class="note">These are changes to the plan. The team should add what each real build taught them.</p></div></section>
+<section class="band"><div class="w two top">
+<div class="st"><h2>What makes it hard</h2><ul>
+<li><b>Seeing enough detail.</b> A cheap lens has to show pores and patterns only a few thousandths of a millimeter wide.</li>
+<li><b>Real tape is messy.</b> Dust, soot and bubbles can fool an AI that learned from clean slides.</li>
+<li><b>Look-alikes.</b> Different grasses look nearly the same, even to experts.</li>
+<li><b>Cost.</b> Our first parts list came in above the $120 goal.</li></ul></div>
+<div class="st"><h2>How we stay honest</h2><ul>
+<li>We will publish where the AI gets it wrong, not only where it works.</li>
+<li>If the camera inside the box isn't ready, we will photograph the tape on a school microscope and say so.</li>
+<li>Diary volunteers give consent, and nobody's name is kept with their symptoms.</li></ul></div>
+</div></section>
+</div>
+
+<div class="page" id="market" hidden>
+<section class="band"><div class="w"><h1>Between a free guess and a €50,000 machine</h1>
+<p class="lead">Accurate pollen monitors exist. The ones we priced cost far more than most families or school clubs could spend.</p>
+<table class="stack" id="comp"><thead><tr><th></th><th class="us">AllerScope goal</th><th>Counting station</th><th>Automatic monitor</th><th>Pollen Wise sensor</th></tr></thead><tbody></tbody></table>
+<p class="note">Sources: Swisens, a maker of automatic monitors, for trap and monitor costs. Pollen Wise FAQ, October 2025, which gives no price or accuracy figure. Lo and others, 2019, for station sampling. AllerScope is a prototype and is not for sale.</p>
+</div></section>
+<section class="band soft"><div class="w two top"><div class="st"><h2>What the equipment costs</h2><p>These are purchase or parts costs, not selling prices. Our figure covers the parts for one prototype and leaves out labor.</p></div><div class="bars" id="cost"></div></div></section>
+<section class="band"><div class="w"><h2>Who it is for</h2><div class="cards">
+<div><h3>First: families and schools</h3><p>Families managing allergies or asthma, plus the school nurses and coaches who decide on outdoor practice.</p></div>
+<div><h3>Second: allergy clinics</h3><p>Doctors who want to know what a patient was breathing between visits.</p></div>
+<div><h3>Third: cities and data users</h3><p>Health departments, weather apps and researchers who need street-level counts.</p></div></div></div></section>
+<section class="band soft"><div class="w two top">
+<div class="st"><h2>Market segments</h2><ul><li><b>Place:</b> Austin first, then the San Francisco Bay Area</li><li><b>People:</b> households with allergies or asthma</li><li><b>Habit:</b> people who already check a pollen app or host an air sensor</li><li><b>Buyers:</b> schools, clinics, cities and data companies</li></ul></div>
+<div class="st"><h2>Market size</h2><p><b>Total:</b> about 129,000 public and private schools in the United States, before counting clinics or homes.</p><p><b>Within reach:</b> schools and allergy clinics in Central Texas and the Bay Area. The team is still counting them.</p><p><b>First target:</b> pilot sites the team has spoken with. The number goes here once they agree.</p><p class="note">Source: National Center for Education Statistics, 2019 to 2021.</p></div>
+</div></section>
+<section class="band"><div class="w two top">
+<div class="st"><h2>What people put up with now</h2><ul><li>Forecasts that cover a whole city</li><li>Counts from a station that may be far away</li><li>Not knowing which pollen is theirs</li></ul></div>
+<div class="st"><h2>Why early users would care</h2><ul><li>A measurement from their own block, every hour</li><li>A pattern they can bring to a doctor</li><li>A price a school club or clinic could consider</li></ul></div>
+</div></section>
+</div>
+
+<div class="page" id="team" hidden>
+<section class="band"><div class="w"><h1>Meet the team</h1><p class="lead">Five students: four in Austin, Texas, and one in California.</p>
+<div class="cards" id="tm"></div><p class="note">Photos and full biographies should come from each teammate, with a parent's OK.</p></div></section>
+</div>
+
+<div class="page" id="partners" hidden>
+<section class="band"><div class="w"><h1>We are looking for partners</h1><p class="lead">Nobody is listed here until they say yes. This is who could help most.</p>
+<div class="cards">
+<div><h3>Mentors</h3><p>The team will add the adults who give feedback, with their names and roles.</p></div>
+<div><h3>Allergists and asthma nurses</h3><p>Tell us what accuracy you would need before you trusted a count.</p></div>
+<div><h3>Pollen counters</h3><p>Check our hand counts and show us what we are missing.</p></div>
+<div><h3>Schools and clinics</h3><p>Give a test box a safe spot outdoors for a few weeks.</p></div>
+<div><h3>Community groups</h3><p>Help us reach allergy and asthma families who want to try the diary.</p></div>
+</div></div></section>
+</div>
+
+<div class="page" id="impact" hidden>
+<section class="band"><div class="w two">
+<div class="st"><h1>What we want to change</h1><p class="lead">Fewer surprise bad days, because people can see pollen coming.</p>
+<p>A school could move practice indoors on a high-grass afternoon. A family could close the windows before the oak peaks. We also want people to know their air without paying a medical bill to find out.</p>
+<p class="note">AllerScope does not replace an allergy test or a doctor's visit.</p></div>
+<img class="pic" src="shelf.jpg" width="950" height="640" alt="An AllerScope box beside a phone with a sample juniper reading">
+</div></section>
+<section class="band soft"><div class="w"><h2>What we will measure</h2><div class="cards">
+<div><span class="big">1</span><p>box running in Austin, with sticky slides at two more sites</p></div>
+<div><span class="big">10 to 30</span><p>volunteers keeping a symptom diary for at least four weeks</p></div>
+<div><span class="big">15+</span><p>interviews with doctors, nurses, scientists and schools</p></div>
+</div><p class="note">These are goals from our plan, not results.</p></div></section>
+<section class="band"><div class="w"><h2>Outreach, workshops and media</h2><p>Nothing to show yet. School demos, workshops and news coverage will go here, with photos and dates, once they happen.</p></div></section>
+</div>
+
+<div class="page" id="contact" hidden>
+<section class="band"><div class="w"><h1>Get in touch</h1><p class="lead">We would like to hear from allergy families, schools, doctors, engineers and anyone who counts pollen.</p>
+<div class="cards">
+<div><h3>Team email</h3><p>To be added by the team</p></div>
+<div><h3>Phone</h3><p>To be added by the team</p></div>
+<div><h3>Instagram and LinkedIn</h3><p>To be added by the team</p></div>
+<div><h3>Good reasons to write</h3><ul><li>Ask for a demo or a talk</li><li>Offer to host a box</li><li>Suggest a partnership</li><li>Media questions</li></ul></div>
+</div>
+<p class="warn">Having trouble breathing? Follow your asthma action plan and call 911 or your local emergency number.</p></div></section>
+</div>
+
+<div class="page" id="get-a-box" hidden>
+<section class="band"><div class="w two"><div class="st"><h1>Get a box</h1><p class="lead">AllerScope is a prototype, so there is nothing to buy yet. Here is what we plan to offer.</p>
+<p>The team hasn't set a price. Parts for one basic prototype cost $146.49, and our goal is about $120.</p></div>
+<img class="pic" src="shelf.jpg" width="950" height="640" alt="An AllerScope box beside a phone with a sample reading"></div></section>
+<section class="band soft"><div class="w"><h2>What we plan to offer</h2><div class="cards">
+<div><h3>The box</h3><p>For a porch, a school roof or a clinic window.</p></div>
+<div><h3>Tape refills</h3><p>New sticky tape when a reel runs out.</p></div>
+<div><h3>School and clinic view</h3><p>One screen for all the boxes in a district or practice.</p></div>
+<div><h3>Free app</h3><p>The map, the levels and the symptom diary.</p></div></div></div></section>
+<section class="band"><div class="w"><h2>Tell us what you need</h2><div class="cards">
+<div><h3>Free demo</h3><p>See the microscope and meet the team.</p></div>
+<div><h3>Waitlist</h3><p>Hear from us when a box is ready.</p></div>
+<div><h3>Purchase request</h3><p>Tell us how many boxes you would want, and where.</p></div>
+<div><h3>Distributors</h3><p>Talk to us about schools or clinics you already serve.</p></div>
+<div><h3>Investors</h3><p>Ask us about costs and next steps.</p></div></div>
+<p>For any of these, <a href="#contact">contact the team</a>.</p></div></section>
+</div>
+
+<div class="page" id="privacy" hidden>
+<section class="band"><div class="w"><h1>Privacy and terms</h1>
+<h2>Privacy</h2><p>This site has no forms and does not ask for any information about you. The AllerScope app will need a privacy policy of its own before anyone uses it, because a symptom diary is health information.</p>
+<h2>Terms</h2><p>AllerScope is a student project. It is an environmental sensor, not a medical device, and nothing here is medical advice or a diagnosis. Sample screens use made-up data. Prices and plans can change.</p>
+<p class="note">Draft wording. The team and a parent or coach should read it before the site goes public.</p></div></section>
+</div>
+</main>
+<footer><div class="w"><img class="plate" src="logo.png" width="685" height="700" alt="AllerScope logo">
+<p>© 2026 Team AllerScope. Created for the Conrad Challenge 2026-27. This is a student entry and is not endorsed by the Conrad Challenge.</p>
+<p>AllerScope is an environmental sensor and awareness tool. It is not a diagnosis or medical advice. Having trouble breathing? Use your asthma action plan and call 911.</p>
+<p>Email, phone, Instagram and LinkedIn: to be added by the team.</p>
+<p><a href="#privacy">Privacy and terms</a></p></div></footer>
+<script>
+{
+const $=s=>document.querySelector(s),rows=(id,a,h)=>{$(id+' tbody').innerHTML=a.map(r=>'<tr>'+r.map((c,i)=>i?`<td data-l="${h[i]}"${h.us===i?' class="us"':''}>${c}</td>`:`<th scope="row">${c}</th>`).join('')+'</tr>').join('')};
+rows('#spec',[['Computer','Raspberry Pi 4','Runs the camera and the AI'],['Camera','8-megapixel Raspberry Pi camera, lens removed','Takes the hourly picture'],['Microscope','Reversed camera lens, or a 20X objective','Makes a grain large enough to name'],['Air sampler','5-volt blower fan and a printed slit','Draws in a measured amount of air'],['Pollen tape','Clear sticky tape on two reels','Gives every hour its own patch'],['Tape drive','Small stepper motor','Moves the tape one patch'],['Case','3D-printed PETG with a rain hood','Keeps out rain and stray light'],['Software','Python and OpenCV, with an AI image model','Counts grains and sends them to the map']],['','What we use','What it does']);
+const h=['','AllerScope goal','Counting station','Automatic monitor','Pollen Wise sensor'];h.us=1;
+rows('#comp',[['Cost','About $120, not yet priced','About €5,000 for the trap, plus about €15,000 a year to run','€50,000 to €70,000','Not published, by quote'],['Counts','Every hour','24-hour averages, at least 3 days a week','Automatic','Every hour'],['Accuracy','Not tested yet','The method we will compare with','Used by professionals','No figure on its FAQ page'],['Ease of use','Plug in, change the tape','Needs trained people','Needs a fixed site','Hosted by schools, clinics and cities'],['Access','Homes, schools, clinics','Few sites','Few sites','Free app where there is a sensor'],['What is new','Links counts to your own symptoms','Long-running records','Fast and detailed','A network of sensors']],h);
+$('#cost').innerHTML=[['Automatic monitor','€50,000 to €70,000',100],['Trap for hand counting','about €5,000',8.3],['AllerScope prototype parts','$146.49',.25,1]].map(r=>`<div${r[3]?' class="r"':''}><b>${r[1]}</b> ${r[0]}<i style="width:${r[2]}%"></i></div>`).join('');
+$('#tm').innerHTML=[['Akhil','Captain and research lead','Leads pollen science, trains and checks the AI, and runs the symptom diary and safety rules.'],['Taman','Engineering lead','Builds the box: optics, fan, tape drive, case and outdoor setup.'],['Shreyas','Software lead','Writes the camera, AI and dashboard code, and leads the website.'],['Prisha','Business and finance lead','Handles the budget, customer interviews, pricing and market research.'],['Saanvi','Media lead','Leads the logo, photos, video and brand, and compares competitors.']].map(r=>`<div><span class="face" aria-hidden="true">${r[0][0]}</span><h3>${r[0]}</h3><b>${r[1]}</b><p>${r[2]}</p></div>`).join('');
+const pages=[...document.querySelectorAll('.page')],links=[...document.querySelectorAll('nav a:not(.brand)')];
+const show=(first)=>{const id=location.hash.slice(1),video=id==='video',p=pages.find(x=>x.id===id)||pages[0];
+ pages.forEach(x=>x.hidden=x!==p);links.forEach(a=>a.hash==='#'+p.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(video)$('#video').scrollIntoView();else if(!first)scrollTo(0,0);};
+addEventListener('hashchange',()=>show());show(true);
+$('[data-jump]').addEventListener('click',e=>{e.preventDefault();$('#video').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});});
+}
+</script>
+<script type="module">
+const embed = await window.claude?.use?.("embed");
+await embed?.render?.(document.getElementById("film"), {server: "Artifacts", tool: "render_artifact", input: {slug: "https://claude.ai/artifact/V4qpCReiY8Mydz6MnbcpiQ"}, theme: "light", editable: false});
+</script>
+</body>
+</html>
